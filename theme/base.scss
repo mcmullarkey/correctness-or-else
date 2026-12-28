@@ -1,0 +1,62 @@
+/*-- scss:defaults --*/
+// Type and layout shared by both color modes.
+$font-family-sans-serif: "Atkinson Hyperlegible Next", system-ui, sans-serif;
+$font-family-monospace: "Atkinson Hyperlegible Mono", ui-monospace, monospace;
+$headings-font-family: "Chakra Petch", "Atkinson Hyperlegible Next", sans-serif;
+$headings-font-weight: 600;
+$font-size-root: 18px;
+$line-height-base: 1.65;
+$link-decoration: underline;
+
+/*-- scss:rules --*/
+@import url("https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Mono:wght@400;700&family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;1,400&family=Chakra+Petch:wght@600&display=swap");
+
+a { text-underline-offset: .18em; }
+:focus-visible { outline: 3px solid $bars !important; outline-offset: 3px; }
+main p, main li { max-width: 68ch; }
+
+.navbar { border-bottom: 1px solid $surface; }
+.navbar-title { font-family: $headings-font-family; }
+
+h2, .h2 { border-bottom: 0; margin-top: 2.5rem; }
+.quarto-title .title { font-size: clamp(1.9rem, 6vw, 2.5rem); line-height: 1.15; }
+.quarto-title .title:has(.bars) { font-size: clamp(2rem, 8.5vw, 3.5rem); }
+.quarto-title .subtitle, .quarto-title-meta, .description { color: $muted; }
+.bars { color: $bars; text-shadow: $glow; }
+
+blockquote, #listing-pinned .quarto-post {
+  border-left: 9px double $bars;
+  padding: .25rem 0 .25rem 1.25rem;
+}
+.blockquote, blockquote, blockquote p { color: $body-color; }
+
+.quarto-listing-default .quarto-post {
+  display: block;
+  margin-bottom: 2.25rem;
+  .thumbnail { display: none; }
+  .body .listing-title { font-size: 1.45rem; margin: 0 0 .25rem; }
+  .listing-title a { color: $body-color; text-decoration: none; }
+  .listing-title a:hover { color: $link-color; text-decoration: underline; }
+  .listing-description a { color: $body-color; text-decoration: none; }
+  .metadata, .metadata a { color: $muted; text-decoration: none; }
+  .metadata { display: flex; gap: 1rem; margin-top: .35rem; }
+}
+
+div.quarto-post .listing-categories .listing-category,
+.quarto-title .quarto-categories .quarto-category {
+  color: $link-color;
+  border: 1px solid $link-color;
+  border-radius: 0;
+  font-size: .85rem;
+  opacity: 1;
+  padding: .1rem .6rem;
+  text-transform: none;
+  a { text-decoration: none; }
+}
+.quarto-listing-category .category { color: $body-color; }
+#title-block-header.quarto-title-block.default .quarto-title-meta-heading {
+  opacity: 1;
+  text-transform: none;
+}
+#listing-pinned .metadata { display: none; }
+#listing-pinned .quarto-post { margin-bottom: 0; }

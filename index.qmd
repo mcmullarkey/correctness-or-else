@@ -1,5 +1,6 @@
 ---
-title: "correctness || else"
+title: "correctness [||]{.bars} else"
+pagetitle: "correctness || else"
 subtitle: "What are the promises and pitfalls of prioritizing correctness?"
 toc: false
 listing:
