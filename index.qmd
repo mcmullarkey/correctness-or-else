@@ -3,6 +3,7 @@ title: "correctness [||]{.bars} else"
 pagetitle: "correctness || else"
 subtitle: "What are the promises and pitfalls of prioritizing correctness?"
 toc: false
+search: false
 listing:
   - id: pinned
     contents: start-here.qmd
