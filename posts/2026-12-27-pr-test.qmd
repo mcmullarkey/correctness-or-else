@@ -1,0 +1,8 @@
+---
+title: "PR path test"
+date: 2026-12-27
+description: "Not for merging."
+categories: [note]
+---
+
+Test.
