@@ -26,7 +26,7 @@ listing:
 ::: {#pinned}
 :::
 
-## Posts
+## [All posts](index.qmd) {#all-posts}
 
 ::: {#posts}
 :::
