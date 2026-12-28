@@ -25,9 +25,8 @@ website:
 format:
   html:
     theme:
-      light: [default, theme/light.scss, theme/base.scss]
       dark: [default, theme/dark.scss, theme/base.scss]
-    respect-user-color-scheme: true
+      light: [default, theme/light.scss, theme/base.scss]
     highlight-style: a11y
     toc: true
 
