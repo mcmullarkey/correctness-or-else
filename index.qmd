@@ -1,0 +1,31 @@
+---
+title: "correctness || else"
+subtitle: "What are the promises and pitfalls of prioritizing correctness?"
+toc: false
+listing:
+  - id: pinned
+    contents: start-here.qmd
+    type: default
+    fields: [title, description]
+    sort-ui: false
+    filter-ui: false
+  - id: posts
+    contents: posts
+    type: default
+    sort: "date desc"
+    categories: true
+    fields: [date, title, description, categories, reading-time]
+    sort-ui: false
+    filter-ui: false
+    feed: true
+---
+
+## Pinned
+
+::: {#pinned}
+:::
+
+## Posts
+
+::: {#posts}
+:::

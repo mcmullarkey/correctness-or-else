@@ -1,0 +1,33 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+    - "posts/**/*.qmd"
+
+website:
+  title: "correctness || else"
+  description: "What are the promises and pitfalls of prioritizing correctness?"
+  site-url: https://mcmullarkey.github.io/correctness-or-else/
+  repo-url: https://github.com/mcmullarkey/correctness-or-else
+  repo-actions: [edit]
+  navbar:
+    right:
+      - text: Start here
+        href: start-here.qmd
+      - icon: github
+        href: https://github.com/mcmullarkey/correctness-or-else
+        aria-label: GitHub
+      - icon: rss
+        href: index.xml
+        aria-label: RSS
+
+format:
+  html:
+    theme:
+      light: cosmo
+      dark: darkly
+    toc: true
+
+execute:
+  freeze: auto

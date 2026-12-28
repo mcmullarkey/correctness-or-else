@@ -1,0 +1,8 @@
+---
+title: "Hello"
+date: 2026-12-27
+description: "A placeholder until the first real post."
+categories: [note]
+---
+
+Placeholder.

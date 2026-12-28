@@ -1,0 +1,9 @@
+---
+title: "What are we doing overall?"
+date: 2026-12-27
+description: "The question behind this blog."
+---
+
+What are the promises and pitfalls of prioritizing correctness?
+
+*More soon.*
