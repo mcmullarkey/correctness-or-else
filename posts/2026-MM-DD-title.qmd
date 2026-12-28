@@ -1,0 +1,11 @@
+---
+title: "Teat phone post"
+date: 2026-12-27
+description: "Just a phone test"
+categories: [note]
+---
+
+# Does the markdown work? 
+
+I *hope* so. Let's check [this](https://ngrok.com/blog/quantization)
+out.
