@@ -1,9 +1,31 @@
 ---
-title: "What are we doing overall?"
-date: 2026-12-27
-description: "The question behind this blog."
+title: "What is correct code?"
+date: 2026-12-29
+description: "At least the stakes are low"
 ---
 
-What are the promises and pitfalls of prioritizing correctness?
+I'm going to spend a ton of effort trying to answer that simple question. Because if I give a simple answer, thorny problems leap out of the trees to swallow me whole.
+## Try #1
+>Correct code should do what the coder wants it to do. 
 
-*More soon.*
+But how well has the coder defined success? Would another coder prioritize something else entirely? What if the original coder builds something great that solves the wrong problem?
+## Try #2
+>Correct code should do what the user wants it to do. 
+
+What if different users disagree on what the code should do? What if the same user wants different things from the code over time?
+## Try #3
+>Correct code should be well-tested + robust. 
+
+Robust to what? A load balancer issue? An earthquake? And don't even get me started on what well-tested could mean.
+## Where I've settled for now
+>Code can only be correct in the context of explicitly stated goals and assumptions. 
+>
+ The code's correctness can get argued on two levels: 
+>- Whether the explicit goals + assumptions make sense
+ >- How well we can prove the code accomplishes those goals
+## A long way to go
+However, I'm nowhere close to satisfied with that definition. Its lack of succinctness sets my teeth on edge. Its certain corner cases keep me awake at night. I'm going to be using this site to post my attempts + thoughts on refining this definition.
+## What am I in for?
+Expect wild experimentation, reflections on a myriad of resources, and a lot of sweary confusion. I'm a former therapist who's now somehow a machine learning engineer, things will get weird.
+
+Building software is more exciting and nerve-wracking than ever. We have new, sci-fi-like tools, and rapidly escalating expectations to match. We're marching into a future where it's correctness or else. So, if for no one else but me, I'm going to figure out a definition of "correct code" that lets me meet that moment.
